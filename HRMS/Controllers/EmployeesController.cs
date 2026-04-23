@@ -24,6 +24,13 @@ namespace HRMS.Controllers
             new Employee(){Id=1,FirstName="yamen",LastName="beala" ,Email="yamen@gmail.com",Position="DEV" ,BirthDate= new DateTime(2000,1,25)},
             new Employee(){Id=2,FirstName="yazan",LastName="kamal" ,Email="yazan@gmail.com", Position="DEV" ,BirthDate= new DateTime(2001,2,24)},
             new Employee(){Id=3,FirstName="abood",LastName="yusef" , Position="MANGER" ,BirthDate= new DateTime(2002,2,24)},
+            new Employee(){Id=3,FirstName="abood",LastName="yusef" , Position="MANGER" ,BirthDate= new DateTime(2002,2,24)},
+            new Employee(){Id=3,FirstName="abood",LastName="yusef" , Position="MANGER" ,BirthDate= new DateTime(2002,2,24)},
+            new Employee(){Id=3,FirstName="abood",LastName="yusef" , Position="MANGER" ,BirthDate= new DateTime(2002,2,24)},            new Employee(){Id=3,FirstName="abood",LastName="yusef" , Position="MANGER" ,BirthDate= new DateTime(2002,2,24)},
+            new Employee(){Id=3,FirstName="abood",LastName="yusef" , Position="MANGER" ,BirthDate= new DateTime(2002,2,24)},
+            new Employee(){Id=3,FirstName="abood",LastName="yusef" , Position="MANGER" ,BirthDate= new DateTime(2002,2,24)},
+            new Employee(){Id=3,FirstName="abood",LastName="yusef" , Position="MANGER" ,BirthDate= new DateTime(2002,2,24)},
+
             new Employee(){Id=4,FirstName="Ahmad",LastName="Thougan" ,Position="HR" ,BirthDate= new DateTime(2003,2,24)}
 
 
@@ -42,7 +49,7 @@ namespace HRMS.Controllers
         //The Data Notaation Have To Be Unic 
         public IActionResult GetByCriteria([FromQuery]SearchEmployeeDTO dto )//صيغه الداتا اللي هرجعها 
             // ? == nullabel
-         //https://localhost:44373/api/Employees/GetEmployees?position=HR
+         
 
         {
          
